@@ -17,6 +17,8 @@ The HTML character codes/entities are stored in `xmlFiles\searchXml.xml`, and th
 </root>
 ```
 
+For now, any `&` symbols **must** be manually replaced with underscores (`_`), otherwise the XML reading code will complain. If an automatic workaround is found, it'll be implemented, but this is how it works for now. A side effect of this is that typing the `&` symbol into html-ccap won't show anything, while typing the underscore into it will show everything like usual. Underscores are replaced by `&` symbols in the output at runtime so that it looks correct to the end user.
+
 If you want to add your own entries, copy one of the `<characterCode>` lines to a new line and replace the text in the middle. For example, if you wanted to add the greater than sign (`>`), you'd do the following:
 
 1. Make a copy of this line: `<characterCode>Yen: _yen;</characterCode>`
