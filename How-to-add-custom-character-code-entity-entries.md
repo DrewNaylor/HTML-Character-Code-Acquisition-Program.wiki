@@ -1,3 +1,6 @@
+**NB:** This page is out of date as the current version of the XML document uses aliases to make searching easier and eliminate duplicate entries. Even though the below information won't directly apply anymore, the general idea of copying a part and changing the text should still work. Duplicated aliases are untested, so it may be a good idea to avoid that. See here: https://github.com/DrewNaylor/HTML-Character-Code-Acquisition-Program/blob/master/xmlFiles/searchXml.xml
+
+**Original text:**<br>
 The HTML character codes/entities are stored in `xmlFiles\searchXml.xml`, and this file is placed in the build directory after a successful build (which means that any changes to the same file in the build directory will be overwritten). The element names may change at any time, but for now below is what's in this file as of July 13, 2019:
 
 ```xml
